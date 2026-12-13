@@ -15,6 +15,7 @@ brew "hunk"
 
 # Tools
 brew "bat"
+brew "glow"
 brew "curl"
 brew "coreutils"
 brew "gawk"
