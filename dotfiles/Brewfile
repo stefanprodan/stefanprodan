@@ -90,6 +90,7 @@ brew "crane"
 brew "cosign"
 brew "trivy"
 brew "grype"
+brew "osv-scanner"
 
 # Cloud
 brew "awscli"
