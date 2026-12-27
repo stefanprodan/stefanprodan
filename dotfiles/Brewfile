@@ -50,9 +50,9 @@ brew "trufflehog"
 brew "betterleaks"
 brew "sops"
 brew "step"
-brew "zizmor"
 brew "pinact"
-brew "actionlint"
+tap "jdx/arbitre", "https://github.com/jdx/arbitre", trusted: true
+cask "jdx/arbitre/arbitre"
 
 # Languages
 brew "cue"
